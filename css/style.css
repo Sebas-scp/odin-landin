@@ -4,20 +4,27 @@ body{
     margin: 0px;
     padding: 0px;
     min-height: 100vh;
+    font-size: 18px;
+    color: #E5E7EB;
 
     flex-direction: column;
+    justify-content: center;
 }
 
 .header-container,
 .footer-container{
     background-color: #1F2937;
     display: flex;
-    flex:1;
     flex-direction: column;
+    height: 72px;
 }
 
 .header-container{
     flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    gap: 50%;
 }
 
 .header-logo{
@@ -33,16 +40,24 @@ body{
     padding: 0;
     margin: 0;
     list-style: none;
+    gap: 20px;
 }
+
+a{
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
 
 .content-container{
     display: flex;
     flex: 3;
 }
 
+
+
 .footer-container{
     display: flex;
-    flex: 1;
     justify-content: center;
     align-items:center;
 }
