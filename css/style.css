@@ -25,7 +25,9 @@ body{
     flex-wrap: nowrap;
 
     gap: 30%;
-    padding: 20px 80px 80px 80px ;
+    /*padding: 20px 80px 80px 80px ;*/
+    padding: 1% 15%;
+    flex: 1;
 }
 
 .header-logo{
@@ -42,6 +44,8 @@ body{
     margin: 0;
     list-style: none;
     gap: 20px;
+
+    flex-wrap: nowrap;
 }
 
 a{
@@ -61,7 +65,7 @@ a{
 
         .top-card{
             background-color: #1F2937; ;
-            padding: 40px 80px 80px 80px ;
+            padding: 5% 15%;
 
             display: flex;
             gap: 40px;
@@ -109,36 +113,73 @@ a{
         }
         
         .boxes-container{
-            padding: 10px 80px 80px 80px ;
+            /*padding: 10px 220px 80px 220px ;*/
+            padding: 1% 20%;
 
             display: flex;
             flex-direction: row;
-            justify-content: center;
-            gap: 50px;
+            gap: 1%;
         }
 
         .boxes-title{
             font-size: 36px;
             color: #1F2937;
             font-weight: 900;
+            margin-top: 1;
         }
 
         .boxes{
             display: flex;
             flex-direction: column;
             justify-content: center;
-            align-items: center;
+            align-items: flex-start;
+            flex: 1 2 70px;
         }
 
         #box-frame{
             border: 2px solid #3882F6 ;
             border-radius: 5px;
-            width: 150px;
-            height: 150px;
+            width: 100px;
+            height: 100px;
+
+            display: flex;
+            flex: 1 1 100px;
         }
 
         .box-text{
             color: #1F2937;
+
+            display: flex;
+            flex: 1 1 100px;
+        }
+
+        /* *********** QUOTE CARD *************** */
+        .quote-card{
+            background-color: #E5E7EB;
+            padding: 5% 20%;
+
+            display: flex;
+            flex-direction: column;
+        }
+
+        .quote-text{
+            color: #1F2937;
+            font-size: 36px;
+            font-weight: 300;
+            font-style: italic;
+            text-align: justify;
+            margin: 0;
+
+            display: flex;
+        }
+
+        .quote-author{
+            color: #1F2937;
+            font-size: 36px;
+            font-weight: bold;
+
+            display: flex;
+            justify-content: flex-end;
         }
 
 /* *********** FOOTER *************** */
