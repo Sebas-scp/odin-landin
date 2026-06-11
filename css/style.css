@@ -38,16 +38,15 @@ body{
 
 
 /* *********** CONTENT *************** */
+    .content-container{
+        display: flex;
+
+        flex-direction: column;
+        justify-content: center;
+        align-items: stretch;
+    }
+
         /* *********** TOP CARD *************** */
-        .content-container{
-            display: flex;
-            flex: 4;
-
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-        }
-
         .top-card{
             background-color: #1F2937;
             padding: 3% 15%;
@@ -93,13 +92,12 @@ body{
         .boxes-panel{
             display: flex;
             flex-direction: column;
-            padding-top: 1%;
-            padding-bottom: 2%;
+            padding: 2% 20%;
         }
 
         .boxes-container{
             display: flex;
-            gap: 10%;
+            gap: 8%;
             justify-content: center;
         }
 
@@ -108,6 +106,8 @@ body{
             color: #1F2937;
             font-weight: 900;
             text-align: center;
+            margin-top: 0;
+            margin-bottom: 36px;
         }
 
         #box-frame{
@@ -152,6 +152,48 @@ body{
             display: flex;
             justify-content: flex-end;
         }
+
+
+        /* *********** SIGN UP CARD *************** */
+        .text-container{
+            display: flex;
+
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .top-card{
+            padding: 3% 15%;
+
+            display: flex;
+            gap: 40px;
+        }
+
+        .card-info{
+            display: flex;
+            flex: 1;
+            flex-direction: column;
+            align-items: flex-start;
+            justify-content: flex-start;
+        }
+
+        .card-title{
+            font-size: 48px;
+            color: #F9FAF8;
+            font-weight: 900;
+            margin: 0;
+        }
+
+        .card-button{
+            background-color: #3882F6;
+            color: #E5E7EB; ;
+            border-radius: 7px;
+            height: 35px;
+            width: 100px;
+            font-weight: bold;
+        }
+
 
 /* *********** FOOTER *************** */
 
