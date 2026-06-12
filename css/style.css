@@ -57,10 +57,9 @@ body{
 
         .card-info{
             display: flex;
-            flex: 1;
+            flex: 1 0 100px;
             flex-direction: column;
-            align-items: flex-start;
-            justify-content: flex-start;
+            justify-content: center;
         }
 
         .card-title{
@@ -74,17 +73,16 @@ body{
             background-color: #3882F6;
             color: #E5E7EB; ;
             border-radius: 7px;
-            height: 35px;
-            width: 100px;
+            height: 40px;
+            width: 110px;
             font-weight: bold;
+            font-size: 20px;
         }
 
         .card-img{
             display: flex;
-            flex-basis: 200px;
-            width: 600px;
-            max-height: 200px;
-            flex: 1;
+            max-height: 300px;
+            flex: 1 0 100px;
         }
 
 
@@ -155,43 +153,33 @@ body{
 
 
         /* *********** SIGN UP CARD *************** */
-        .text-container{
+        .sign-up-card{
+            background-color: #3882F6;
             display: flex;
-
-            flex-direction: column;
+            gap: 80px;
             justify-content: center;
-            align-items: center;
-        }
-
-        .top-card{
+            margin: 3% 15%;
             padding: 3% 15%;
-
-            display: flex;
-            gap: 40px;
+            align-items: center;
+            border-radius: 12px;
         }
+    
 
-        .card-info{
-            display: flex;
-            flex: 1;
-            flex-direction: column;
-            align-items: flex-start;
-            justify-content: flex-start;
-        }
-
-        .card-title{
-            font-size: 48px;
+        .sign-up-title{
             color: #F9FAF8;
             font-weight: 900;
             margin: 0;
         }
 
-        .card-button{
+        .sign-up-button{
             background-color: #3882F6;
-            color: #E5E7EB; ;
+            color: #F9FAF8;
+            border: 3px solid #F9FAF8;
             border-radius: 7px;
             height: 35px;
             width: 100px;
             font-weight: bold;
+            align-self: center;
         }
 
 
